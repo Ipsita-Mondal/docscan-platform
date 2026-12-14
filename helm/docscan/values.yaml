@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/ipsita-mondal-30/docscan-platform
-  tag: "550ed7abc082c276dd0d3ad47334c073db125e8e"
+  tag: "ce879770c8cff155471cfc2bfcf1aac7585f5500"
 api:
   replicas: 2
   resources: {requests: {cpu: 100m, memory: 128Mi}, limits: {cpu: 500m, memory: 256Mi}}
